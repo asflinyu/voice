@@ -1,0 +1,22 @@
+# 忽略临时文件和输出
+*.wav
+*.log
+*.txt
+output/
+*.m4a
+
+# 忽略大型预训练模型目录
+CosyVoice-main/
+
+# 忽略 __pycache__
+__pycache__/
+*.pyc
+
+# 忽略 IDE 配置
+.vscode/
+.idea/
+
+# 忽略数据文件
+*.csv
+*.json
+*.pkl
